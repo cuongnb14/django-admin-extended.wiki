@@ -35,7 +35,7 @@ class PostAdmin(ExtendedAdminModel):
 - **ext_write_only_fields** (list, default []) Only show these fields in edit mode
 - **enable_foreign_link** (boolean, default True) Add link for foregin key in change list page
 
-## Automatically register admin for all models
+## Automatically register all models
 Add this code at **end of admin.py file** of **lastest install app (INSTALLED_APPS setting)**
 ```python
 from admin_extended.utils import auto_register_model_admin
@@ -50,9 +50,10 @@ This function will automatic register admin for all unregistered model
 - ignore_models: list model you don't want auto register. specify by <app_label>.<model_name>. Eg: 'users.user'
 
 
-# Advand
+# Advanced
 
-## Add custom object tools item in change list or change form
+## Add custom object tools
+Add custom object tools item in change list or change form
 ```python
 from admin_extended.decorators import object_tool
 from admin_extended.base import ExtendedAdminModel
