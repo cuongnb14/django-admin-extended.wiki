@@ -35,6 +35,21 @@ class PostAdmin(ExtendedAdminModel):
 - **ext_write_only_fields** (list, default []) Only show these fields in edit mode
 - **enable_foreign_link** (boolean, default True) Add link for foregin key in change list page
 
+## Automatically Register All Models In Django Admin
+Add this code at **end of admin.py file** of **lastest install app (INSTALLED_APPS setting)**
+```python
+from admin_extended.utils import auto_register_model_admin
+
+auto_register_model_admin()
+```
+
+**auto_register_model_admin(default_model_admin_class=DefaultModelAdmin, ignore_models=[]):**
+This function will automatic register admin for all unregistered model 
+
+- default_model_admin_class: DefaultModelAdmin will list all fields (exclude TextField) of model in change list page, you can custom your model admin and pass to this param
+- ignore_models: list model you don't want auto register. specify by <app_label>.<model_name>. Eg: 'users.user'
+
+
 # Advand
 
 ## Add custom object tools item in change list or change form
@@ -94,6 +109,11 @@ class CustomerAdmin(ExtendedAdminModel):
 
 ![Change list object tool](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/demo-custom-object-tools.png?raw=true)
 
-
+## Add bookmark
+- Go to page you want add to bookmark
+- Click bookmark button add bottom right
+- Choose name of bookmark
+- You also can manage book mark (add, delete, change order, ...) in bookmark model
+![Change list object tool](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/demo-bookmark.png?raw=true)
 
 
