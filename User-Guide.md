@@ -1,4 +1,6 @@
 # Basic Usage
+## Use `ExtendedAdminModel`
+
 ```python
 from django.apps import apps
 from django.contrib import admin
@@ -34,6 +36,15 @@ class PostAdmin(ExtendedAdminModel):
 - **ext_read_only_fields** (list, default []) Only show these fields in view mode. Default custom fields start with `display_` was mark as read only so you don't need add these fields to ext_read_only_fields
 - **ext_write_only_fields** (list, default []) Only show these fields in edit mode
 - **enable_foreign_link** (boolean, default True) Add link for foregin key in change list page
+
+## Use `DefaultModelAdmin`
+Use can use `DefaultModelAdmin` to quickly define model admin for model. This class will auto register all field in model to list_display (ignore TextField, JsonField by default), auto add to list_filter for choice fields
+
+```python
+@admin.register(models.Player)
+class PlayerAdmin(DefaultModelAdmin):
+    list_display_ignore_field_name = ("access_token", "gid", "wallet_id")
+```
 
 ## Automatically register all models
 Add this code at **end of admin.py file** of **lastest install app (INSTALLED_APPS setting)**
