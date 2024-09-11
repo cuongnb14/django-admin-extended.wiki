@@ -35,7 +35,7 @@ class PostAdmin(ExtendedAdminModel):
 - **ext_write_only_fields** (list, default []) Only show these fields in edit mode
 - **enable_foreign_link** (boolean, default True) Add link for foregin key in change list page
 
-## Automatically Register All Models In Django Admin
+## Automatically register admin for all models
 Add this code at **end of admin.py file** of **lastest install app (INSTALLED_APPS setting)**
 ```python
 from admin_extended.utils import auto_register_model_admin
