@@ -1,0 +1,8 @@
+Change list page
+![Change list object tool](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/change-list-page.png?raw=true)
+
+Read only mode
+![Change list object tool](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/view-mode.png?raw=true)
+
+Edit mode
+![Change list object tool](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/edit-mode.png?raw=true)
