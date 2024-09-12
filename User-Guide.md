@@ -128,4 +128,33 @@ class CustomerAdmin(ExtendedAdminModel):
 - You also can manage book mark (add, delete, change order, ...) in bookmark model
 ![Change list object tool](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/demo-bookmark.png?raw=true)
 
+# Chart
+This app provides an easy way to create bar and line charts in Django Admin.
+
+Example with model
+```python
+class Rating(models.Model):
+    customer = models.ForeignKey(Customer, on_delete=models.CASCADE, related_name='ratings')
+    value = models.IntegerField()
+    comment = models.TextField(blank=True, null=True)
+    created_at = models.DateTimeField()
+    
+    def __str__(self):
+        return str(self.id)
+```
+
+We can go to django admin and define chart to visualize rating count by time, like this
+
+![](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/create-chart.png?raw=true)
+
+Result
+
+![Change list object tool](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/view-chart.png?raw=true)
+
+
+
+
+
+
+
 
