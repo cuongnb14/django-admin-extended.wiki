@@ -6,3 +6,10 @@ Read only mode
 
 Edit mode
 ![Change list object tool](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/edit-mode.png?raw=true)
+
+Create chart
+![Create chart](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/create-chart.jpg?raw=true)
+
+View chart
+![Change list object tool](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/view-chart.jpg?raw=true)
+
