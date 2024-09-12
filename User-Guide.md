@@ -131,7 +131,7 @@ class CustomerAdmin(ExtendedAdminModel):
 # Chart
 This app provides an easy way to create bar and line charts in Django Admin.
 
-Example with model
+Example with model `Rating` in app `shop`
 ```python
 class Rating(models.Model):
     customer = models.ForeignKey(Customer, on_delete=models.CASCADE, related_name='ratings')
@@ -145,11 +145,11 @@ class Rating(models.Model):
 
 We can go to django admin and define chart to visualize rating count by time, like this
 
-![](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/create-chart.png?raw=true)
+![Create chart](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/create-chart.jpg?raw=true)
 
 Result
 
-![Change list object tool](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/view-chart.png?raw=true)
+![Change list object tool](https://github.com/cuongnb14/django-admin-extended/blob/master/screenshots/view-chart.jpg?raw=true)
 
 
 
