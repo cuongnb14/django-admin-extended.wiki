@@ -1,6 +1,6 @@
 # Install via pip
 ```sh
-pip install git+https://github.com/cuongnb14/django-admin-extended.git@v5.1.4#egg=django-admin-extended
+pip install git+https://github.com/cuongnb14/django-admin-extended.git@v5.1.5#egg=django-admin-extended
 ```
 
 # Django setting
